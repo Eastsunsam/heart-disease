@@ -1,0 +1,21 @@
+{
+  "model_name": "decision_tree",
+  "best_cv_score": 0.9853658536585366,
+  "best_params": {},
+  "test_accuracy": 0.9853658536585366,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ]
+}

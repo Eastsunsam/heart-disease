@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+joblib
+scikit-learn==1.9.1
+pandas
+numpy
+matplotlib
+seaborn
+prometheus-client
